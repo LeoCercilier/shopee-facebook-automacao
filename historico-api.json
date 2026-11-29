@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-28T21:06:15.410Z",
+  "atualizado_em": "2026-11-29T21:22:51.485Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2185,6 +2185,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1551774513636354",
       "publicado_em": "2026-11-28T21:06:15.410Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/aws-builders/stop-ai-agents-acting-on-bluffs-a-strands-decider-2b-tool-gate-test-5004",
+      "chave": "https://dev.to/aws-builders/stop-ai-agents-acting-on-bluffs-a-strands-decider-2b-tool-gate-test-5004",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1552851103528695",
+      "publicado_em": "2026-11-29T21:22:51.485Z"
     }
   ]
 }
