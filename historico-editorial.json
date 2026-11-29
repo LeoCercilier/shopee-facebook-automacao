@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-28T20:34:54.427Z",
+  "atualizado_em": "2026-11-29T20:54:19.727Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2663,6 +2663,50 @@
       "titulo": "Aparelho de jantar em promoção: peças, lugares e material",
       "post_id": "1402223216297975_122131304493476480",
       "publicado_em": "2026-11-28T20:34:54.427Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "sebrae-pr",
+      "fonte_nome": "Sebrae/PR",
+      "url": "https://sebraepr.com.br/como-economizar-na-sua-empresa-com-a-sustentabilidade/",
+      "titulo": "Como economizar na sua empresa com a sustentabilidade",
+      "post_id": "369805844018354_1552832560197216",
+      "publicado_em": "2026-11-29T20:53:52.846Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1247772158429331",
+      "pagina_nome": "Studio Marine Cuidados Pessoais",
+      "fonte_id": "folha-equilibrio",
+      "fonte_nome": "Folha Equilíbrio e Saúde",
+      "url": "https://www1.folha.uol.com.br/equilibrio/2026/11/veja-5-calendarios-do-advento-com-itens-de-beleza-para-presentear-no-natal.shtml",
+      "titulo": "Veja 5 calendários do advento com itens de beleza para presentear no Natal",
+      "post_id": "1247772158429331_122129477595485849",
+      "publicado_em": "2026-11-29T20:54:03.285Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1332730186586435",
+      "pagina_nome": "Rota das Duas Rodas - Acessórios",
+      "fonte_id": "motociclismo-online",
+      "fonte_nome": "Motociclismo Online",
+      "url": "https://motociclismoonline.com.br/noticias/triumph-bonneville-t140-billy-joel-leiloada-por-3-milhoes-de-reais/",
+      "titulo": "Triumph Bonneville T140 de Billy Joel é leiloada por R$ 3 milhões",
+      "post_id": "1332730186586435_122125487607486415",
+      "publicado_em": "2026-11-29T20:54:11.011Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1402223216297975",
+      "pagina_nome": "Casa & Conforto Utilidades",
+      "fonte_id": "casa-abril",
+      "fonte_nome": "Casa Abril",
+      "url": "https://casa.abril.com.br/casas-apartamentos/apartamento-no-jardim-botanico-no-rio-de-janeiro-tem-estilo-atmosfera-vintage-tropical/",
+      "titulo": "Apartamento no Jardim Botânico, no Rio de Janeiro, tem estilo atmosfera “vintage tropical”",
+      "post_id": "1402223216297975_122131541169476480",
+      "publicado_em": "2026-11-29T20:54:19.727Z"
     }
   ]
 }
