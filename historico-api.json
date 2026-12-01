@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-29T21:22:51.485Z",
+  "atualizado_em": "2026-12-01T03:58:30.576Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2197,6 +2197,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1552851103528695",
       "publicado_em": "2026-11-29T21:22:51.485Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
+      "chave": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1554201583393647",
+      "publicado_em": "2026-12-01T03:58:30.576Z"
     }
   ]
 }
