@@ -1,39 +1,36 @@
 {
-  "gerado_em": "2026-11-29T20:54:19.728Z",
-  "publicados": 4,
-  "sem_conteudo": 0,
+  "gerado_em": "2026-12-01T03:11:02.536Z",
+  "publicados": 3,
+  "sem_conteudo": 1,
   "erros": 0,
   "resultados": [
     {
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1552832560197216",
-      "tipo": "feed",
-      "titulo": "Como economizar na sua empresa com a sustentabilidade",
-      "url": "https://sebraepr.com.br/como-economizar-na-sua-empresa-com-a-sustentabilidade/",
-      "fonte": "Sebrae/PR",
-      "fonte_id": "sebrae-pr"
+      "post_id": "369805844018354_1554166156730523",
+      "tipo": "photo",
+      "titulo": "“Volta ao passado”. Moreira Franco lembra por que temos Lei das Estatais",
+      "url": "https://braziljournal.com/volta-ao-passado-moreira-franco-lembra-por-que-temos-lei-das-estatais",
+      "fonte": "Brazil Journal",
+      "fonte_id": "brazil-journal"
     },
     {
       "page_id": "1247772158429331",
       "pagina_nome": "Studio Marine Cuidados Pessoais",
-      "status": "publicado",
-      "post_id": "1247772158429331_122129477595485849",
-      "tipo": "feed",
-      "titulo": "Veja 5 calendários do advento com itens de beleza para presentear no Natal",
-      "url": "https://www1.folha.uol.com.br/equilibrio/2026/11/veja-5-calendarios-do-advento-com-itens-de-beleza-para-presentear-no-natal.shtml",
-      "fonte": "Folha Equilíbrio e Saúde",
-      "fonte_id": "folha-equilibrio"
+      "status": "sem_conteudo",
+      "fontes_com_erro": [
+        "Sociedade Brasileira de Dermatologia"
+      ]
     },
     {
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122125487607486415",
+      "post_id": "1332730186586435_122125814703486415",
       "tipo": "feed",
-      "titulo": "Triumph Bonneville T140 de Billy Joel é leiloada por R$ 3 milhões",
-      "url": "https://motociclismoonline.com.br/noticias/triumph-bonneville-t140-billy-joel-leiloada-por-3-milhoes-de-reais/",
+      "titulo": "Sexto lote da CFMOTO com 600 motos esgota em 10 minutos",
+      "url": "https://motociclismoonline.com.br/noticias/sexto-lote-da-cfmoto-com-600-motos-esgota-em-10-minutos/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -41,12 +38,12 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122131541169476480",
-      "tipo": "photo",
-      "titulo": "Apartamento no Jardim Botânico, no Rio de Janeiro, tem estilo atmosfera “vintage tropical”",
-      "url": "https://casa.abril.com.br/casas-apartamentos/apartamento-no-jardim-botanico-no-rio-de-janeiro-tem-estilo-atmosfera-vintage-tropical/",
-      "fonte": "Casa Abril",
-      "fonte_id": "casa-abril"
+      "post_id": "1402223216297975_122131819281476480",
+      "tipo": "feed",
+      "titulo": "Black Friday: como comparar ofertas do mesmo modelo",
+      "url": "https://blog.precolandia.com.br/comparar-ofertas-do-mesmo-modelo-na-black/",
+      "fonte": "Blog Preçolandia",
+      "fonte_id": "precolandia"
     }
   ]
 }
