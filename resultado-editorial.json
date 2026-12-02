@@ -1,36 +1,39 @@
 {
-  "gerado_em": "2026-12-01T03:11:02.536Z",
-  "publicados": 3,
-  "sem_conteudo": 1,
+  "gerado_em": "2026-12-02T11:19:24.212Z",
+  "publicados": 4,
+  "sem_conteudo": 0,
   "erros": 0,
   "resultados": [
     {
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1554166156730523",
-      "tipo": "photo",
-      "titulo": "“Volta ao passado”. Moreira Franco lembra por que temos Lei das Estatais",
-      "url": "https://braziljournal.com/volta-ao-passado-moreira-franco-lembra-por-que-temos-lei-das-estatais",
-      "fonte": "Brazil Journal",
-      "fonte_id": "brazil-journal"
+      "post_id": "369805844018354_1555587676588371",
+      "tipo": "feed",
+      "titulo": "Como aplicar a Matriz SWOT para aprimorar o desempenho do seu negócio",
+      "url": "https://sebraepr.com.br/como-aplicar-a-matriz-swot-para-aprimorar-o-desempenho-do-seu-negocio/",
+      "fonte": "Sebrae/PR",
+      "fonte_id": "sebrae-pr"
     },
     {
       "page_id": "1247772158429331",
       "pagina_nome": "Studio Marine Cuidados Pessoais",
-      "status": "sem_conteudo",
-      "fontes_com_erro": [
-        "Sociedade Brasileira de Dermatologia"
-      ]
+      "status": "publicado",
+      "post_id": "1247772158429331_122130131343485849",
+      "tipo": "feed",
+      "titulo": "Mitos e verdades sobre como cuidar da pele",
+      "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/mitos-e-verdades-sobre-como-cuidar-da-pele.shtml",
+      "fonte": "Folha Equilíbrio e Saúde",
+      "fonte_id": "folha-equilibrio"
     },
     {
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122125814703486415",
+      "post_id": "1332730186586435_122126141895486415",
       "tipo": "feed",
-      "titulo": "Sexto lote da CFMOTO com 600 motos esgota em 10 minutos",
-      "url": "https://motociclismoonline.com.br/noticias/sexto-lote-da-cfmoto-com-600-motos-esgota-em-10-minutos/",
+      "titulo": "Triumph lança Street Triple 798 Moto2 Edition, com apenas 1.000 unidades",
+      "url": "https://motociclismoonline.com.br/noticias/triumph-street-triple-798-moto2-edition-exclusiva/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -38,12 +41,12 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122131819281476480",
-      "tipo": "feed",
-      "titulo": "Black Friday: como comparar ofertas do mesmo modelo",
-      "url": "https://blog.precolandia.com.br/comparar-ofertas-do-mesmo-modelo-na-black/",
-      "fonte": "Blog Preçolandia",
-      "fonte_id": "precolandia"
+      "post_id": "1402223216297975_122132113533476480",
+      "tipo": "photo",
+      "titulo": "Ar-condicionado no verão: 3 coisas para checar antes do calorão chegar para economizar energia e evitar dores de cabeça",
+      "url": "https://casa.abril.com.br/minha-casa/ar-condicionado-no-verao-3-coisas-para-checar-antes-do-calorao-chegar-para-economizar-energia-e-evitar-dores-de-cabeca/",
+      "fonte": "Casa Abril",
+      "fonte_id": "casa-abril"
     }
   ]
 }

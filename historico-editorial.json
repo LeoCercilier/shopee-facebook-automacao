@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-01T03:11:02.534Z",
+  "atualizado_em": "2026-12-02T11:19:24.211Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2740,6 +2740,50 @@
       "titulo": "Black Friday: como comparar ofertas do mesmo modelo",
       "post_id": "1402223216297975_122131819281476480",
       "publicado_em": "2026-12-01T03:11:02.534Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "sebrae-pr",
+      "fonte_nome": "Sebrae/PR",
+      "url": "https://sebraepr.com.br/como-aplicar-a-matriz-swot-para-aprimorar-o-desempenho-do-seu-negocio/",
+      "titulo": "Como aplicar a Matriz SWOT para aprimorar o desempenho do seu negócio",
+      "post_id": "369805844018354_1555587676588371",
+      "publicado_em": "2026-12-02T11:19:02.079Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1247772158429331",
+      "pagina_nome": "Studio Marine Cuidados Pessoais",
+      "fonte_id": "folha-equilibrio",
+      "fonte_nome": "Folha Equilíbrio e Saúde",
+      "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/mitos-e-verdades-sobre-como-cuidar-da-pele.shtml",
+      "titulo": "Mitos e verdades sobre como cuidar da pele",
+      "post_id": "1247772158429331_122130131343485849",
+      "publicado_em": "2026-12-02T11:19:10.343Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1332730186586435",
+      "pagina_nome": "Rota das Duas Rodas - Acessórios",
+      "fonte_id": "motociclismo-online",
+      "fonte_nome": "Motociclismo Online",
+      "url": "https://motociclismoonline.com.br/noticias/triumph-street-triple-798-moto2-edition-exclusiva/",
+      "titulo": "Triumph lança Street Triple 798 Moto2 Edition, com apenas 1.000 unidades",
+      "post_id": "1332730186586435_122126141895486415",
+      "publicado_em": "2026-12-02T11:19:17.590Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1402223216297975",
+      "pagina_nome": "Casa & Conforto Utilidades",
+      "fonte_id": "casa-abril",
+      "fonte_nome": "Casa Abril",
+      "url": "https://casa.abril.com.br/minha-casa/ar-condicionado-no-verao-3-coisas-para-checar-antes-do-calorao-chegar-para-economizar-energia-e-evitar-dores-de-cabeca/",
+      "titulo": "Ar-condicionado no verão: 3 coisas para checar antes do calorão chegar para economizar energia e evitar dores de cabeça",
+      "post_id": "1402223216297975_122132113533476480",
+      "publicado_em": "2026-12-02T11:19:24.211Z"
     }
   ]
 }
