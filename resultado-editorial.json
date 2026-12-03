@@ -1,39 +1,34 @@
 {
-  "gerado_em": "2026-12-02T11:19:24.212Z",
-  "publicados": 4,
-  "sem_conteudo": 0,
+  "gerado_em": "2026-12-03T15:18:31.785Z",
+  "publicados": 3,
+  "sem_conteudo": 1,
   "erros": 0,
   "resultados": [
     {
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1555587676588371",
+      "post_id": "369805844018354_1556859746461164",
       "tipo": "feed",
-      "titulo": "Como aplicar a Matriz SWOT para aprimorar o desempenho do seu negócio",
-      "url": "https://sebraepr.com.br/como-aplicar-a-matriz-swot-para-aprimorar-o-desempenho-do-seu-negocio/",
-      "fonte": "Sebrae/PR",
-      "fonte_id": "sebrae-pr"
+      "titulo": "MANIFESTO. Agências reguladoras não são cabides de emprego político",
+      "url": "https://braziljournal.com/manifesto-agencias-reguladoras-nao-sao-cabides-de-emprego-politico",
+      "fonte": "Brazil Journal",
+      "fonte_id": "brazil-journal"
     },
     {
       "page_id": "1247772158429331",
       "pagina_nome": "Studio Marine Cuidados Pessoais",
-      "status": "publicado",
-      "post_id": "1247772158429331_122130131343485849",
-      "tipo": "feed",
-      "titulo": "Mitos e verdades sobre como cuidar da pele",
-      "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/mitos-e-verdades-sobre-como-cuidar-da-pele.shtml",
-      "fonte": "Folha Equilíbrio e Saúde",
-      "fonte_id": "folha-equilibrio"
+      "status": "sem_conteudo",
+      "fontes_com_erro": []
     },
     {
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122126141895486415",
+      "post_id": "1332730186586435_122126393559486415",
       "tipo": "feed",
-      "titulo": "Triumph lança Street Triple 798 Moto2 Edition, com apenas 1.000 unidades",
-      "url": "https://motociclismoonline.com.br/noticias/triumph-street-triple-798-moto2-edition-exclusiva/",
+      "titulo": "Mobil Moto4 Latin Cup define primeiro campeão em Goiânia",
+      "url": "https://motociclismoonline.com.br/competicoes/mobil-moto4-latin-cup-define-primeiro-campeao-em-goiania/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -41,12 +36,12 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122132113533476480",
-      "tipo": "photo",
-      "titulo": "Ar-condicionado no verão: 3 coisas para checar antes do calorão chegar para economizar energia e evitar dores de cabeça",
-      "url": "https://casa.abril.com.br/minha-casa/ar-condicionado-no-verao-3-coisas-para-checar-antes-do-calorao-chegar-para-economizar-energia-e-evitar-dores-de-cabeca/",
-      "fonte": "Casa Abril",
-      "fonte_id": "casa-abril"
+      "post_id": "1402223216297975_122132387865476480",
+      "tipo": "feed",
+      "titulo": "Amigo secreto: escolha um presente útil para a casa",
+      "url": "https://blog.precolandia.com.br/presente-util-de-amigo-secreto/",
+      "fonte": "Blog Preçolandia",
+      "fonte_id": "precolandia"
     }
   ]
 }
