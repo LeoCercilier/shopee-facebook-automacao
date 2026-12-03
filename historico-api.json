@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-02T11:52:59.217Z",
+  "atualizado_em": "2026-12-03T15:57:33.276Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2221,6 +2221,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1555614896585649",
       "publicado_em": "2026-12-02T11:52:59.217Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
+      "chave": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1556894713124334",
+      "publicado_em": "2026-12-03T15:57:33.276Z"
     }
   ]
 }
