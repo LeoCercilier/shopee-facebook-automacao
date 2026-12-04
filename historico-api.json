@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-03T15:57:33.276Z",
+  "atualizado_em": "2026-12-04T21:31:25.937Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2233,6 +2233,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1556894713124334",
       "publicado_em": "2026-12-03T15:57:33.276Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+      "chave": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1558273142986491",
+      "publicado_em": "2026-12-04T21:31:25.937Z"
     }
   ]
 }
