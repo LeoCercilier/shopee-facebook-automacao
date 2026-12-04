@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-03T15:18:31.784Z",
+  "atualizado_em": "2026-12-04T21:12:06.610Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2817,6 +2817,50 @@
       "titulo": "Amigo secreto: escolha um presente útil para a casa",
       "post_id": "1402223216297975_122132387865476480",
       "publicado_em": "2026-12-03T15:18:31.784Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "sebrae-pr",
+      "fonte_nome": "Sebrae/PR",
+      "url": "https://sebraepr.com.br/limite-de-faturamento-do-mei/",
+      "titulo": "Limite de faturamento do MEI: qual é o teto e o que acontece se ele for ultrapassado?",
+      "post_id": "369805844018354_1558260866321052",
+      "publicado_em": "2026-12-04T21:11:38.223Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1247772158429331",
+      "pagina_nome": "Studio Marine Cuidados Pessoais",
+      "fonte_id": "sbd",
+      "fonte_nome": "Sociedade Brasileira de Dermatologia",
+      "url": "https://www.sbd.org.br/dezembro-laranja-alerta-que-brasileiros-conhecem-riscos-do-sol-mas-ainda-falham-na-prevencao-do-cancer-de-pele/",
+      "titulo": "Dezembro Laranja alerta que brasileiros conhecem riscos do sol, mas ainda falham na prevenção do câncer de pele",
+      "post_id": "1247772158429331_122130709233485849",
+      "publicado_em": "2026-12-04T21:11:49.007Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1332730186586435",
+      "pagina_nome": "Rota das Duas Rodas - Acessórios",
+      "fonte_id": "motociclismo-online",
+      "fonte_nome": "Motociclismo Online",
+      "url": "https://motociclismoonline.com.br/noticias/honda-retorna-a-ccxp26-com-kuromi-mobilidade-e-competicoes/",
+      "titulo": "Honda retorna à CCXP26 com Kuromi, mobilidade e competições",
+      "post_id": "1332730186586435_122126652825486415",
+      "publicado_em": "2026-12-04T21:11:56.802Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1402223216297975",
+      "pagina_nome": "Casa & Conforto Utilidades",
+      "fonte_id": "casa-abril",
+      "fonte_nome": "Casa Abril",
+      "url": "https://casa.abril.com.br/casas-apartamentos/decoracao-de-casa-de-praia-na-bahia-foi-inspirada-no-tom-ocre-das-falesias-que-cercam-o-terreno/",
+      "titulo": "Decoração de casa de praia na Bahia foi inspirada no tom ocre das falésias que cercam o terreno",
+      "post_id": "1402223216297975_122132659329476480",
+      "publicado_em": "2026-12-04T21:12:06.610Z"
     }
   ]
 }

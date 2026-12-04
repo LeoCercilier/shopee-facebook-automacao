@@ -1,34 +1,39 @@
 {
-  "gerado_em": "2026-12-03T15:18:31.785Z",
-  "publicados": 3,
-  "sem_conteudo": 1,
+  "gerado_em": "2026-12-04T21:12:06.611Z",
+  "publicados": 4,
+  "sem_conteudo": 0,
   "erros": 0,
   "resultados": [
     {
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1556859746461164",
+      "post_id": "369805844018354_1558260866321052",
       "tipo": "feed",
-      "titulo": "MANIFESTO. Agências reguladoras não são cabides de emprego político",
-      "url": "https://braziljournal.com/manifesto-agencias-reguladoras-nao-sao-cabides-de-emprego-politico",
-      "fonte": "Brazil Journal",
-      "fonte_id": "brazil-journal"
+      "titulo": "Limite de faturamento do MEI: qual é o teto e o que acontece se ele for ultrapassado?",
+      "url": "https://sebraepr.com.br/limite-de-faturamento-do-mei/",
+      "fonte": "Sebrae/PR",
+      "fonte_id": "sebrae-pr"
     },
     {
       "page_id": "1247772158429331",
       "pagina_nome": "Studio Marine Cuidados Pessoais",
-      "status": "sem_conteudo",
-      "fontes_com_erro": []
+      "status": "publicado",
+      "post_id": "1247772158429331_122130709233485849",
+      "tipo": "feed",
+      "titulo": "Dezembro Laranja alerta que brasileiros conhecem riscos do sol, mas ainda falham na prevenção do câncer de pele",
+      "url": "https://www.sbd.org.br/dezembro-laranja-alerta-que-brasileiros-conhecem-riscos-do-sol-mas-ainda-falham-na-prevencao-do-cancer-de-pele/",
+      "fonte": "Sociedade Brasileira de Dermatologia",
+      "fonte_id": "sbd"
     },
     {
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122126393559486415",
+      "post_id": "1332730186586435_122126652825486415",
       "tipo": "feed",
-      "titulo": "Mobil Moto4 Latin Cup define primeiro campeão em Goiânia",
-      "url": "https://motociclismoonline.com.br/competicoes/mobil-moto4-latin-cup-define-primeiro-campeao-em-goiania/",
+      "titulo": "Honda retorna à CCXP26 com Kuromi, mobilidade e competições",
+      "url": "https://motociclismoonline.com.br/noticias/honda-retorna-a-ccxp26-com-kuromi-mobilidade-e-competicoes/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -36,12 +41,12 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122132387865476480",
-      "tipo": "feed",
-      "titulo": "Amigo secreto: escolha um presente útil para a casa",
-      "url": "https://blog.precolandia.com.br/presente-util-de-amigo-secreto/",
-      "fonte": "Blog Preçolandia",
-      "fonte_id": "precolandia"
+      "post_id": "1402223216297975_122132659329476480",
+      "tipo": "photo",
+      "titulo": "Decoração de casa de praia na Bahia foi inspirada no tom ocre das falésias que cercam o terreno",
+      "url": "https://casa.abril.com.br/casas-apartamentos/decoracao-de-casa-de-praia-na-bahia-foi-inspirada-no-tom-ocre-das-falesias-que-cercam-o-terreno/",
+      "fonte": "Casa Abril",
+      "fonte_id": "casa-abril"
     }
   ]
 }
