@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-05T20:54:21.216Z",
+  "gerado_em": "2026-12-06T20:55:58.817Z",
   "publicados": 4,
   "sem_conteudo": 0,
   "erros": 0,
@@ -8,21 +8,21 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1559392199541252",
+      "post_id": "369805844018354_1560544409426031",
       "tipo": "feed",
-      "titulo": "A brecha na Anvisa que criou um mercado ilegal de bilhões",
-      "url": "https://braziljournal.com/a-brecha-na-anvisa-que-criou-um-mercado-ilegal-de-bilhoes",
-      "fonte": "Brazil Journal",
-      "fonte_id": "brazil-journal"
+      "titulo": "Capital de giro: o que é, como calcular e qual a importância para sua empresa",
+      "url": "https://sebraepr.com.br/capital-de-giro/",
+      "fonte": "Sebrae/PR",
+      "fonte_id": "sebrae-pr"
     },
     {
       "page_id": "1247772158429331",
       "pagina_nome": "Studio Marine Cuidados Pessoais",
       "status": "publicado",
-      "post_id": "1247772158429331_122130932565485849",
+      "post_id": "1247772158429331_122131154529485849",
       "tipo": "feed",
-      "titulo": "Campanha Dezembro Laranja promove dia de atendimento gratuito para identificar sinais suspeitos de câncer de pele",
-      "url": "https://www.sbd.org.br/campanha-dezembro-laranja-promove-dia-de-atendimento-gratuito-para-identificar-sinais-suspeitos-de-cancer-de-pele/",
+      "titulo": "Dezembro Laranja 2026 alerta para os sinais do câncer da pele",
+      "url": "https://www.sbd.org.br/dezembro-laranja-2026-alerta-para-os-sinais-do-cancer-da-pele/",
       "fonte": "Sociedade Brasileira de Dermatologia",
       "fonte_id": "sbd"
     },
@@ -30,10 +30,10 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122126855439486415",
+      "post_id": "1332730186586435_122127034239486415",
       "tipo": "feed",
-      "titulo": "BMW anuncia investimentos no Brasil e confirma produção nacional da F 450 GS",
-      "url": "https://motociclismoonline.com.br/noticias/bmw-investimentos-brasil-producao-nacional-f-450-gs/",
+      "titulo": "Eric Granado luta até o fim e fica com o vice-campeonato no MOTO1000GP",
+      "url": "https://motociclismoonline.com.br/competicoes/honda-racing-vice-granado-moto1000gp-2026/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -41,12 +41,12 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122132969115476480",
-      "tipo": "feed",
-      "titulo": "Balança de cozinha: tara, precisão e capacidade para receitas",
-      "url": "https://blog.precolandia.com.br/balanca-de-cozinha-como-escolher/",
-      "fonte": "Blog Preçolandia",
-      "fonte_id": "precolandia"
+      "post_id": "1402223216297975_122133222255476480",
+      "tipo": "photo",
+      "titulo": "Mix de madeiras: apartamento tem piso em ipê na sala e tábuas corridas de jatobá na ala íntima",
+      "url": "https://casa.abril.com.br/casas-apartamentos/mix-de-madeiras-apartamento-tem-piso-em-ipe-na-sala-e-tabuas-corridas-de-jatoba-na-ala-intima/",
+      "fonte": "Casa Abril",
+      "fonte_id": "casa-abril"
     }
   ]
 }

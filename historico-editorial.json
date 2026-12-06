@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-05T20:54:21.215Z",
+  "atualizado_em": "2026-12-06T20:55:58.815Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2905,6 +2905,50 @@
       "titulo": "Balança de cozinha: tara, precisão e capacidade para receitas",
       "post_id": "1402223216297975_122132969115476480",
       "publicado_em": "2026-12-05T20:54:21.215Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "sebrae-pr",
+      "fonte_nome": "Sebrae/PR",
+      "url": "https://sebraepr.com.br/capital-de-giro/",
+      "titulo": "Capital de giro: o que é, como calcular e qual a importância para sua empresa",
+      "post_id": "369805844018354_1560544409426031",
+      "publicado_em": "2026-12-06T20:55:33.854Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1247772158429331",
+      "pagina_nome": "Studio Marine Cuidados Pessoais",
+      "fonte_id": "sbd",
+      "fonte_nome": "Sociedade Brasileira de Dermatologia",
+      "url": "https://www.sbd.org.br/dezembro-laranja-2026-alerta-para-os-sinais-do-cancer-da-pele/",
+      "titulo": "Dezembro Laranja 2026 alerta para os sinais do câncer da pele",
+      "post_id": "1247772158429331_122131154529485849",
+      "publicado_em": "2026-12-06T20:55:41.884Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1332730186586435",
+      "pagina_nome": "Rota das Duas Rodas - Acessórios",
+      "fonte_id": "motociclismo-online",
+      "fonte_nome": "Motociclismo Online",
+      "url": "https://motociclismoonline.com.br/competicoes/honda-racing-vice-granado-moto1000gp-2026/",
+      "titulo": "Eric Granado luta até o fim e fica com o vice-campeonato no MOTO1000GP",
+      "post_id": "1332730186586435_122127034239486415",
+      "publicado_em": "2026-12-06T20:55:50.111Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1402223216297975",
+      "pagina_nome": "Casa & Conforto Utilidades",
+      "fonte_id": "casa-abril",
+      "fonte_nome": "Casa Abril",
+      "url": "https://casa.abril.com.br/casas-apartamentos/mix-de-madeiras-apartamento-tem-piso-em-ipe-na-sala-e-tabuas-corridas-de-jatoba-na-ala-intima/",
+      "titulo": "Mix de madeiras: apartamento tem piso em ipê na sala e tábuas corridas de jatobá na ala íntima",
+      "post_id": "1402223216297975_122133222255476480",
+      "publicado_em": "2026-12-06T20:55:58.815Z"
     }
   ]
 }
