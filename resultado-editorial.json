@@ -1,39 +1,34 @@
 {
-  "gerado_em": "2026-12-06T20:55:58.817Z",
-  "publicados": 4,
-  "sem_conteudo": 0,
+  "gerado_em": "2026-12-08T02:34:50.227Z",
+  "publicados": 3,
+  "sem_conteudo": 1,
   "erros": 0,
   "resultados": [
     {
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1560544409426031",
-      "tipo": "feed",
-      "titulo": "Capital de giro: o que é, como calcular e qual a importância para sua empresa",
-      "url": "https://sebraepr.com.br/capital-de-giro/",
-      "fonte": "Sebrae/PR",
-      "fonte_id": "sebrae-pr"
+      "post_id": "369805844018354_1562035602610245",
+      "tipo": "photo",
+      "titulo": "Pacote fiscal: um tiro de festim",
+      "url": "https://braziljournal.com/pacote-fiscal-um-tiro-de-festim",
+      "fonte": "Brazil Journal",
+      "fonte_id": "brazil-journal"
     },
     {
       "page_id": "1247772158429331",
       "pagina_nome": "Studio Marine Cuidados Pessoais",
-      "status": "publicado",
-      "post_id": "1247772158429331_122131154529485849",
-      "tipo": "feed",
-      "titulo": "Dezembro Laranja 2026 alerta para os sinais do câncer da pele",
-      "url": "https://www.sbd.org.br/dezembro-laranja-2026-alerta-para-os-sinais-do-cancer-da-pele/",
-      "fonte": "Sociedade Brasileira de Dermatologia",
-      "fonte_id": "sbd"
+      "status": "sem_conteudo",
+      "fontes_com_erro": []
     },
     {
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122127034239486415",
+      "post_id": "1332730186586435_122127304065486415",
       "tipo": "feed",
-      "titulo": "Eric Granado luta até o fim e fica com o vice-campeonato no MOTO1000GP",
-      "url": "https://motociclismoonline.com.br/competicoes/honda-racing-vice-granado-moto1000gp-2026/",
+      "titulo": "Bajaj expande rede em Minas Gerais com nova concessionária em Montes Claros",
+      "url": "https://motociclismoonline.com.br/noticias/bajaj-expande-rede-em-minas-gerais-com-nova-concessionaria-em-montes-claros/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -41,12 +36,12 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122133222255476480",
-      "tipo": "photo",
-      "titulo": "Mix de madeiras: apartamento tem piso em ipê na sala e tábuas corridas de jatobá na ala íntima",
-      "url": "https://casa.abril.com.br/casas-apartamentos/mix-de-madeiras-apartamento-tem-piso-em-ipe-na-sala-e-tabuas-corridas-de-jatoba-na-ala-intima/",
-      "fonte": "Casa Abril",
-      "fonte_id": "casa-abril"
+      "post_id": "1402223216297975_122133523437476480",
+      "tipo": "feed",
+      "titulo": "Filtro de café: como combinar suporte, papel e jarra",
+      "url": "https://blog.precolandia.com.br/filtro-de-cafe-como-combinar/",
+      "fonte": "Blog Preçolandia",
+      "fonte_id": "precolandia"
     }
   ]
 }
