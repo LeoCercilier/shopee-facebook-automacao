@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-08T02:34:50.226Z",
+  "atualizado_em": "2026-12-08T23:46:55.241Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2982,6 +2982,39 @@
       "titulo": "Filtro de café: como combinar suporte, papel e jarra",
       "post_id": "1402223216297975_122133523437476480",
       "publicado_em": "2026-12-08T02:34:50.226Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "sebrae-pr",
+      "fonte_nome": "Sebrae/PR",
+      "url": "https://sebraepr.com.br/marketing-digital-para-pequenas-empresas/",
+      "titulo": "Marketing digital para pequenas empresas: estratégias para começar",
+      "post_id": "369805844018354_1563054519175020",
+      "publicado_em": "2026-12-08T23:46:33.084Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1332730186586435",
+      "pagina_nome": "Rota das Duas Rodas - Acessórios",
+      "fonte_id": "motociclismo-online",
+      "fonte_nome": "Motociclismo Online",
+      "url": "https://motociclismoonline.com.br/noticias/mottu-recebe-aporte-e-passa-a-ter-a-uber-entre-suas-acionistas/",
+      "titulo": "Mottu recebe aporte e passa a ter a Uber entre suas acionistas",
+      "post_id": "1332730186586435_122127478737486415",
+      "publicado_em": "2026-12-08T23:46:44.716Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1402223216297975",
+      "pagina_nome": "Casa & Conforto Utilidades",
+      "fonte_id": "casa-abril",
+      "fonte_nome": "Casa Abril",
+      "url": "https://casa.abril.com.br/casas-apartamentos/reforma-de-apartamento-antigo-traz-personalidade-estampas-e-cores-a-cada-comodo/",
+      "titulo": "Reforma de apartamento antigo traz personalidade, estampas e cores a cada cômodo",
+      "post_id": "1402223216297975_122133709617476480",
+      "publicado_em": "2026-12-08T23:46:55.241Z"
     }
   ]
 }

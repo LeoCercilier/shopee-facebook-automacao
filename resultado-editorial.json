@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T02:34:50.227Z",
+  "gerado_em": "2026-12-08T23:46:55.242Z",
   "publicados": 3,
   "sem_conteudo": 1,
   "erros": 0,
@@ -8,12 +8,12 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1562035602610245",
-      "tipo": "photo",
-      "titulo": "Pacote fiscal: um tiro de festim",
-      "url": "https://braziljournal.com/pacote-fiscal-um-tiro-de-festim",
-      "fonte": "Brazil Journal",
-      "fonte_id": "brazil-journal"
+      "post_id": "369805844018354_1563054519175020",
+      "tipo": "feed",
+      "titulo": "Marketing digital para pequenas empresas: estratégias para começar",
+      "url": "https://sebraepr.com.br/marketing-digital-para-pequenas-empresas/",
+      "fonte": "Sebrae/PR",
+      "fonte_id": "sebrae-pr"
     },
     {
       "page_id": "1247772158429331",
@@ -25,10 +25,10 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122127304065486415",
+      "post_id": "1332730186586435_122127478737486415",
       "tipo": "feed",
-      "titulo": "Bajaj expande rede em Minas Gerais com nova concessionária em Montes Claros",
-      "url": "https://motociclismoonline.com.br/noticias/bajaj-expande-rede-em-minas-gerais-com-nova-concessionaria-em-montes-claros/",
+      "titulo": "Mottu recebe aporte e passa a ter a Uber entre suas acionistas",
+      "url": "https://motociclismoonline.com.br/noticias/mottu-recebe-aporte-e-passa-a-ter-a-uber-entre-suas-acionistas/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -36,12 +36,12 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122133523437476480",
+      "post_id": "1402223216297975_122133709617476480",
       "tipo": "feed",
-      "titulo": "Filtro de café: como combinar suporte, papel e jarra",
-      "url": "https://blog.precolandia.com.br/filtro-de-cafe-como-combinar/",
-      "fonte": "Blog Preçolandia",
-      "fonte_id": "precolandia"
+      "titulo": "Reforma de apartamento antigo traz personalidade, estampas e cores a cada cômodo",
+      "url": "https://casa.abril.com.br/casas-apartamentos/reforma-de-apartamento-antigo-traz-personalidade-estampas-e-cores-a-cada-comodo/",
+      "fonte": "Casa Abril",
+      "fonte_id": "casa-abril"
     }
   ]
 }
