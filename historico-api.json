@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-08T03:03:30.875Z",
+  "atualizado_em": "2026-12-09T00:11:58.923Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2281,6 +2281,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1562057112608094",
       "publicado_em": "2026-12-08T03:03:30.875Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/vladimir_beskorovainyi/how-to-build-an-ai-agent-six-rules-from-measuring-one-oi8",
+      "chave": "https://dev.to/vladimir_beskorovainyi/how-to-build-an-ai-agent-six-rules-from-measuring-one-oi8",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1563071332506672",
+      "publicado_em": "2026-12-09T00:11:58.923Z"
     }
   ]
 }
