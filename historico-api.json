@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T00:11:58.923Z",
+  "atualizado_em": "2026-12-10T04:20:13.253Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2293,6 +2293,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1563071332506672",
       "publicado_em": "2026-12-09T00:11:58.923Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/startupcafe/i-built-a-pixel-art-village-for-founders-meet-the-startup-cafe-3j9l",
+      "chave": "https://dev.to/startupcafe/i-built-a-pixel-art-village-for-founders-meet-the-startup-cafe-3j9l",
+      "titulo": "O que o mercado de startups está mostrando agora",
+      "post_id": "369805844018354_1564358749044597",
+      "publicado_em": "2026-12-10T04:20:13.253Z"
     }
   ]
 }
