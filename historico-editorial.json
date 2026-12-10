@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-08T23:46:55.241Z",
+  "atualizado_em": "2026-12-10T03:39:26.368Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -3015,6 +3015,50 @@
       "titulo": "Reforma de apartamento antigo traz personalidade, estampas e cores a cada cômodo",
       "post_id": "1402223216297975_122133709617476480",
       "publicado_em": "2026-12-08T23:46:55.241Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "brazil-journal",
+      "fonte_nome": "Brazil Journal",
+      "url": "https://braziljournal.com/taxacao-de-incentivados-assusta-o-setor-de-infraestrutura",
+      "titulo": "Taxação de incentivados assusta o setor de infraestrutura",
+      "post_id": "369805844018354_1564328582380947",
+      "publicado_em": "2026-12-10T03:39:01.208Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1247772158429331",
+      "pagina_nome": "Studio Marine Cuidados Pessoais",
+      "fonte_id": "folha-equilibrio",
+      "fonte_nome": "Folha Equilíbrio e Saúde",
+      "url": "https://www1.folha.uol.com.br/equilibrio/2026/12/folha-testa-hidratacao-de-dez-cremes-para-maos-com-precos-de-r-11-a-r-89.shtml",
+      "titulo": "Folha testa hidratação de dez cremes para mãos, com preços de R$ 11 a R$ 89",
+      "post_id": "1247772158429331_122131907841485849",
+      "publicado_em": "2026-12-10T03:39:08.145Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1332730186586435",
+      "pagina_nome": "Rota das Duas Rodas - Acessórios",
+      "fonte_id": "motociclismo-online",
+      "fonte_nome": "Motociclismo Online",
+      "url": "https://motociclismoonline.com.br/noticias/shineray-supera-11-mil-motos-emplacadas-em-novembro-de-2026/",
+      "titulo": "Shineray supera 11 mil motos emplacadas em novembro de 2026",
+      "post_id": "1332730186586435_122127728373486415",
+      "publicado_em": "2026-12-10T03:39:15.537Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1402223216297975",
+      "pagina_nome": "Casa & Conforto Utilidades",
+      "fonte_id": "precolandia",
+      "fonte_nome": "Blog Preçolandia",
+      "url": "https://blog.precolandia.com.br/saco-para-lavar-roupas-como-escolher/",
+      "titulo": "Saco para lavar roupas: como escolher e usar conforme a etiqueta",
+      "post_id": "1402223216297975_122133989919476480",
+      "publicado_em": "2026-12-10T03:39:26.368Z"
     }
   ]
 }
