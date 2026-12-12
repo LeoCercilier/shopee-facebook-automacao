@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-11T06:40:52.479Z",
+  "atualizado_em": "2026-12-12T06:37:41.725Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2317,6 +2317,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1565591738921298",
       "publicado_em": "2026-12-11T06:40:52.479Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/thegdsks/self-hosted-apps-for-small-business-priced-against-saas-2l3b",
+      "chave": "https://dev.to/thegdsks/self-hosted-apps-for-small-business-priced-against-saas-2l3b",
+      "titulo": "Tecnologia aplicada a negócios de forma simples",
+      "post_id": "369805844018354_1566681172145688",
+      "publicado_em": "2026-12-12T06:37:41.725Z"
     }
   ]
 }
