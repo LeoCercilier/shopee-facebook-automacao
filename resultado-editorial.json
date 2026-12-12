@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-11T06:09:43.091Z",
+  "gerado_em": "2026-12-12T06:09:01.255Z",
   "publicados": 3,
   "sem_conteudo": 1,
   "erros": 0,
@@ -8,12 +8,12 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1565572108923261",
+      "post_id": "369805844018354_1566662432147562",
       "tipo": "feed",
-      "titulo": "Imposto de Renda para MEI: quem precisa declarar e como fazer",
-      "url": "https://sebraepr.com.br/como-declarar-imposto-de-renda-mei/",
-      "fonte": "Sebrae/PR",
-      "fonte_id": "sebrae-pr"
+      "titulo": "Precisamos falar sobre dinheiro",
+      "url": "https://braziljournal.com/precisamos-falar-sobre-dinheiro",
+      "fonte": "Brazil Journal",
+      "fonte_id": "brazil-journal"
     },
     {
       "page_id": "1247772158429331",
@@ -25,10 +25,10 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122127954405486415",
+      "post_id": "1332730186586435_122128176477486415",
       "tipo": "feed",
-      "titulo": "CFMOTO confirma último lote para 2026 e reajusta preços das motos",
-      "url": "https://motociclismoonline.com.br/noticias/cfmoto-confirma-ultimo-lote-de-motos-para-2026-e-anuncia-reajuste-de-precos/",
+      "titulo": "Shineray adia lançamento da SBM 500T para 2027",
+      "url": "https://motociclismoonline.com.br/noticias/shineray-adia-lancamento-da-sbm-500t-para-2027/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -36,12 +36,12 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122134246263476480",
-      "tipo": "photo",
-      "titulo": "Decoração de Natal: 6 ideias fáceis e criativas de presépio para fazer em família",
-      "url": "https://casa.abril.com.br/faca-voce-mesmo/decoracao-de-natal-6-ideias-faceis-e-criativas-de-presepio-para-fazer-em-familia/",
-      "fonte": "Casa Abril",
-      "fonte_id": "casa-abril"
+      "post_id": "1402223216297975_122134506339476480",
+      "tipo": "feed",
+      "titulo": "Bicos e sacos de confeitar: monte um conjunto conforme o acabamento",
+      "url": "https://blog.precolandia.com.br/bicos-e-sacos-de-confeitar-como-escolher/",
+      "fonte": "Blog Preçolandia",
+      "fonte_id": "precolandia"
     }
   ]
 }
