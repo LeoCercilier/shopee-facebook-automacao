@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-13T04:54:30.140Z",
+  "gerado_em": "2026-12-14T03:59:33.105Z",
   "publicados": 3,
   "sem_conteudo": 1,
   "erros": 0,
@@ -8,12 +8,12 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1567716775375461",
+      "post_id": "369805844018354_1568798051934000",
       "tipo": "feed",
-      "titulo": "Como organizar e analisar o fluxo de caixa em uma empresa?",
-      "url": "https://sebraepr.com.br/como-organizar-e-analisar-o-fluxo-de-caixa-em-uma-empresa/",
-      "fonte": "Sebrae/PR",
-      "fonte_id": "sebrae-pr"
+      "titulo": "Faixa etária — by Pedro Vinicio",
+      "url": "https://braziljournal.com/faixa-etaria-by-pedro-vinicio",
+      "fonte": "Brazil Journal",
+      "fonte_id": "brazil-journal"
     },
     {
       "page_id": "1247772158429331",
@@ -25,10 +25,10 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122128371129486415",
+      "post_id": "1332730186586435_122128586559486415",
       "tipo": "feed",
-      "titulo": "LiveWire, divisão de motos elétricas da Harley-Davidson, entra em recuperação judicial",
-      "url": "https://motociclismoonline.com.br/noticias/livewire-motos-eletricas-harley-davidson-recuperacao-judicial/",
+      "titulo": "Bajaj Dominar 400 Expedition Pantanal percorre 2.900 km",
+      "url": "https://motociclismoonline.com.br/noticias/bajaj-dominar-400-expedition-pantanal-2026/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -36,12 +36,12 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122134750173476480",
-      "tipo": "photo",
-      "titulo": "Alto brilho, texturas e contrastes: como os acabamentos transformam os ambientes",
-      "url": "https://casa.abril.com.br/decoracao/alto-brilho-texturas-e-contrastes-como-os-acabamentos-transformam-os-ambientes/",
-      "fonte": "Casa Abril",
-      "fonte_id": "casa-abril"
+      "post_id": "1402223216297975_122134947393476480",
+      "tipo": "feed",
+      "titulo": "Balde retrátil ou rígido: qual atende à rotina de limpeza",
+      "url": "https://blog.precolandia.com.br/balde-retratil-ou-rigido-como-escolher/",
+      "fonte": "Blog Preçolandia",
+      "fonte_id": "precolandia"
     }
   ]
 }
