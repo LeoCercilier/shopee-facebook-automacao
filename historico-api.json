@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-13T05:17:12.109Z",
+  "atualizado_em": "2026-12-15T10:53:45.036Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2341,6 +2341,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1567732995373839",
       "publicado_em": "2026-12-13T05:17:12.108Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/rajni_walia_e6082454c67a9/best-white-label-ai-chatbot-platforms-for-marketing-agencies-2026-2027-3i13",
+      "chave": "https://dev.to/rajni_walia_e6082454c67a9/best-white-label-ai-chatbot-platforms-for-marketing-agencies-2026-2027-3i13",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1570147991799006",
+      "publicado_em": "2026-12-15T10:53:45.036Z"
     }
   ]
 }

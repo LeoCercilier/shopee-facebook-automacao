@@ -1,22 +1,22 @@
 {
-  "gerado_em": "2026-12-14T04:29:33.949Z",
+  "gerado_em": "2026-12-15T10:53:48.985Z",
   "modo": "publicacao",
   "politica_links": "somente_shopee_pode_ter_link",
   "resumo": [
     {
       "pagina": "Marketing Tips",
-      "status": "erro",
+      "status": "publicado",
       "stats": {
-        "coletados": 75,
+        "coletados": 76,
         "aprovados_fonte": 11,
         "aprovados_texto": 11,
         "rejeitados": 9,
-        "publicados": 0
+        "publicados": 1
       },
-      "melhor_titulo": null,
-      "score_fonte": null,
-      "score_texto": null,
-      "tem_imagem": false
+      "melhor_titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "score_fonte": 98,
+      "score_texto": 94,
+      "tem_imagem": true
     },
     {
       "pagina": "Studio Marine Cuidados Pessoais",
