@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-16T06:07:22.649Z",
+  "gerado_em": "2026-12-16T21:24:00.582Z",
   "publicados": 3,
   "sem_conteudo": 1,
   "erros": 0,
@@ -8,12 +8,12 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1571021405044998",
+      "post_id": "369805844018354_1571748948305577",
       "tipo": "feed",
-      "titulo": "MEMÓRIA. As ideias e a elegância de Aristóteles Drummond",
-      "url": "https://braziljournal.com/memoria-as-ideias-e-a-elegancia-de-aristoteles-drummond",
-      "fonte": "Brazil Journal",
-      "fonte_id": "brazil-journal"
+      "titulo": "Como abrir um negócio com pouco dinheiro: ideias, investimento e dicas para começar",
+      "url": "https://sebraepr.com.br/pequenos-negocios-que-dao-lucro-ideias-inovadoras-para-empreender-com-pouco-investimento/",
+      "fonte": "Sebrae/PR",
+      "fonte_id": "sebrae-pr"
     },
     {
       "page_id": "1247772158429331",
@@ -25,10 +25,10 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122128974459486415",
+      "post_id": "1332730186586435_122129103159486415",
       "tipo": "feed",
-      "titulo": "Mesmo após reajuste, CFMOTO esgota linha Ibex em minutos no último lote de 2026",
-      "url": "https://motociclismoonline.com.br/noticias/mesmo-apos-reajuste-cfmoto-esgota-linha-ibex-em-minutos-no-ultimo-lote-de-2026/",
+      "titulo": "Avelloz AZ170 Bravo: leveza e fôlego extra para encarar gigantes",
+      "url": "https://motociclismoonline.com.br/testes/avelloz-az170-bravo-leveza-e-folego-extra-para-encarar-gigantes/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -36,12 +36,12 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122135360709476480",
+      "post_id": "1402223216297975_122135511303476480",
       "tipo": "feed",
-      "titulo": "Protetor de colchão: impermeável, ajustável e lavável",
-      "url": "https://blog.precolandia.com.br/protetor-de-colchao-impermeavel-ajustavel/",
-      "fonte": "Blog Preçolandia",
-      "fonte_id": "precolandia"
+      "titulo": "Poltronas icônicas: veja 9 modelos famosos e com qual estilo cada uma combina",
+      "url": "https://casa.abril.com.br/moveis-acessorios/poltronas-iconicas-veja-9-modelos-famosos-e-com-qual-estilo-cada-uma-combina/",
+      "fonte": "Casa Abril",
+      "fonte_id": "casa-abril"
     }
   ]
 }
