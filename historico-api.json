@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T06:40:45.021Z",
+  "atualizado_em": "2026-12-16T21:50:31.347Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2365,6 +2365,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1571042981709507",
       "publicado_em": "2026-12-16T06:40:45.021Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26",
+      "chave": "https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1571767301637075",
+      "publicado_em": "2026-12-16T21:50:31.347Z"
     }
   ]
 }

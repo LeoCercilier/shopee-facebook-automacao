@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-16T06:40:51.484Z",
+  "gerado_em": "2026-12-16T21:50:35.157Z",
   "modo": "publicacao",
   "politica_links": "somente_shopee_pode_ter_link",
   "resumo": [
@@ -7,14 +7,14 @@
       "pagina": "Marketing Tips",
       "status": "publicado",
       "stats": {
-        "coletados": 52,
-        "aprovados_fonte": 8,
-        "aprovados_texto": 8,
-        "rejeitados": 12,
+        "coletados": 51,
+        "aprovados_fonte": 9,
+        "aprovados_texto": 9,
+        "rejeitados": 11,
         "publicados": 1
       },
       "melhor_titulo": "Como a IA pode ajudar no dia a dia do negócio",
-      "score_fonte": 94,
+      "score_fonte": 86,
       "score_texto": 94,
       "tem_imagem": true
     },
