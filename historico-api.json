@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T21:50:31.347Z",
+  "atualizado_em": "2026-12-17T18:31:20.002Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2377,6 +2377,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1571767301637075",
       "publicado_em": "2026-12-16T21:50:31.347Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/kami_butt_69b922ade8de012/the-main-challenges-in-evaluating-ai-agent-performance-4c4e",
+      "chave": "https://dev.to/kami_butt_69b922ade8de012/the-main-challenges-in-evaluating-ai-agent-performance-4c4e",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1572689258211546",
+      "publicado_em": "2026-12-17T18:31:20.002Z"
     }
   ]
 }
