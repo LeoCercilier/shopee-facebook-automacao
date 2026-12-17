@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-16T21:24:00.582Z",
+  "gerado_em": "2026-12-17T18:03:41.971Z",
   "publicados": 3,
   "sem_conteudo": 1,
   "erros": 0,
@@ -8,10 +8,10 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1571748948305577",
+      "post_id": "369805844018354_1572668681546937",
       "tipo": "feed",
-      "titulo": "Como abrir um negócio com pouco dinheiro: ideias, investimento e dicas para começar",
-      "url": "https://sebraepr.com.br/pequenos-negocios-que-dao-lucro-ideias-inovadoras-para-empreender-com-pouco-investimento/",
+      "titulo": "Como abrir uma microempresa: passo a passo para formalizar seu negócio",
+      "url": "https://sebraepr.com.br/como-abrir-uma-microempresa/",
       "fonte": "Sebrae/PR",
       "fonte_id": "sebrae-pr"
     },
@@ -25,23 +25,23 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122129103159486415",
+      "post_id": "1332730186586435_122129279793486415",
       "tipo": "feed",
-      "titulo": "Avelloz AZ170 Bravo: leveza e fôlego extra para encarar gigantes",
-      "url": "https://motociclismoonline.com.br/testes/avelloz-az170-bravo-leveza-e-folego-extra-para-encarar-gigantes/",
-      "fonte": "Motociclismo Online",
-      "fonte_id": "motociclismo-online"
+      "titulo": "José Sarney está internado com pneumonia e Insuficiência cardíaca",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca",
+      "fonte": "Agência Brasil",
+      "fonte_id": "agencia-brasil"
     },
     {
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122135511303476480",
+      "post_id": "1402223216297975_122135701575476480",
       "tipo": "feed",
-      "titulo": "Poltronas icônicas: veja 9 modelos famosos e com qual estilo cada uma combina",
-      "url": "https://casa.abril.com.br/moveis-acessorios/poltronas-iconicas-veja-9-modelos-famosos-e-com-qual-estilo-cada-uma-combina/",
-      "fonte": "Casa Abril",
-      "fonte_id": "casa-abril"
+      "titulo": "Capacho de porta: material, medida e uso na entrada",
+      "url": "https://blog.precolandia.com.br/capacho-de-porta-material-medida-e-uso/",
+      "fonte": "Blog Preçolandia",
+      "fonte_id": "precolandia"
     }
   ]
 }
