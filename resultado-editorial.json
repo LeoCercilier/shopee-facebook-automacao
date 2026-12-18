@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17T18:03:41.971Z",
+  "gerado_em": "2026-12-18T17:53:41.011Z",
   "publicados": 3,
   "sem_conteudo": 1,
   "erros": 0,
@@ -8,12 +8,12 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1572668681546937",
-      "tipo": "feed",
-      "titulo": "Como abrir uma microempresa: passo a passo para formalizar seu negócio",
-      "url": "https://sebraepr.com.br/como-abrir-uma-microempresa/",
-      "fonte": "Sebrae/PR",
-      "fonte_id": "sebrae-pr"
+      "post_id": "369805844018354_1573714408109031",
+      "tipo": "photo",
+      "titulo": "Os planos da Aena em Congonhas: chefs renomados, bares e projetos imobiliários",
+      "url": "https://braziljournal.com/os-planos-da-aena-em-congonhas-chefs-renomados-bares-e-projetos-imobiliarios",
+      "fonte": "Brazil Journal",
+      "fonte_id": "brazil-journal"
     },
     {
       "page_id": "1247772158429331",
@@ -25,23 +25,23 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122129279793486415",
+      "post_id": "1332730186586435_122129465865486415",
       "tipo": "feed",
-      "titulo": "José Sarney está internado com pneumonia e Insuficiência cardíaca",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca",
-      "fonte": "Agência Brasil",
-      "fonte_id": "agencia-brasil"
+      "titulo": "Honda CG 160 cruza barreira inédita no mercado de motos do Brasil",
+      "url": "https://motociclismoonline.com.br/especiais/honda-cg-160-cruza-barreira-inedita-no-mercado-de-motos-do-brasil/",
+      "fonte": "Motociclismo Online",
+      "fonte_id": "motociclismo-online"
     },
     {
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122135701575476480",
-      "tipo": "feed",
-      "titulo": "Capacho de porta: material, medida e uso na entrada",
-      "url": "https://blog.precolandia.com.br/capacho-de-porta-material-medida-e-uso/",
-      "fonte": "Blog Preçolandia",
-      "fonte_id": "precolandia"
+      "post_id": "1402223216297975_122135933217476480",
+      "tipo": "photo",
+      "titulo": "Living de apartamento tem adega integrada e espaço de jogos com mesa redonda",
+      "url": "https://casa.abril.com.br/casas-apartamentos/living-de-apartamento-tem-adega-integrada-e-espaco-de-jogos-com-mesa-redonda/",
+      "fonte": "Casa Abril",
+      "fonte_id": "casa-abril"
     }
   ]
 }
