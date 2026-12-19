@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-18T17:53:41.009Z",
+  "atualizado_em": "2026-12-19T17:17:07.646Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -3367,6 +3367,39 @@
       "titulo": "Living de apartamento tem adega integrada e espaço de jogos com mesa redonda",
       "post_id": "1402223216297975_122135933217476480",
       "publicado_em": "2026-12-18T17:53:41.009Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "sebrae-pr",
+      "fonte_nome": "Sebrae/PR",
+      "url": "https://sebraepr.com.br/mei-pode-ter-funcionario/",
+      "titulo": "MEI pode contratar funcionário? Entenda as regras, os custos e as obrigações",
+      "post_id": "369805844018354_1574744234672715",
+      "publicado_em": "2026-12-19T17:16:48.895Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1332730186586435",
+      "pagina_nome": "Rota das Duas Rodas - Acessórios",
+      "fonte_id": "motociclismo-online",
+      "fonte_nome": "Motociclismo Online",
+      "url": "https://motociclismoonline.com.br/especiais/ducati-celebra-titulos-de-2026-e-lanca-panigale-v4-r-em-edicoes-limitadas/",
+      "titulo": "Ducati celebra títulos de 2026 e lança Panigale V4 R em edições limitadas",
+      "post_id": "1332730186586435_122129648721486415",
+      "publicado_em": "2026-12-19T17:16:59.309Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1402223216297975",
+      "pagina_nome": "Casa & Conforto Utilidades",
+      "fonte_id": "precolandia",
+      "fonte_nome": "Blog Preçolandia",
+      "url": "https://blog.precolandia.com.br/cervejeira-domestica-capacidade/",
+      "titulo": "Cervejeira doméstica: capacidade, prateleiras e indicação de uso",
+      "post_id": "1402223216297975_122136165939476480",
+      "publicado_em": "2026-12-19T17:17:07.646Z"
     }
   ]
 }
