@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-18T18:13:02.975Z",
+  "atualizado_em": "2026-12-19T17:43:38.849Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2401,6 +2401,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1573729378107534",
       "publicado_em": "2026-12-18T18:13:02.975Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+      "chave": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+      "titulo": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+      "post_id": "369805844018354_1574764354670703",
+      "publicado_em": "2026-12-19T17:43:38.849Z"
     }
   ]
 }
