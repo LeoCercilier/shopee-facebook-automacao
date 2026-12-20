@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T17:43:38.849Z",
+  "atualizado_em": "2026-12-20T17:51:04.794Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2413,6 +2413,18 @@
       "titulo": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
       "post_id": "369805844018354_1574764354670703",
       "publicado_em": "2026-12-19T17:43:38.849Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "chave": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1575794607901011",
+      "publicado_em": "2026-12-20T17:51:04.794Z"
     }
   ]
 }

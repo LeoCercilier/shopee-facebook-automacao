@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T17:43:41.140Z",
+  "gerado_em": "2026-12-20T17:51:08.305Z",
   "modo": "publicacao",
   "politica_links": "somente_shopee_pode_ter_link",
   "resumo": [
@@ -7,14 +7,14 @@
       "pagina": "Marketing Tips",
       "status": "publicado",
       "stats": {
-        "coletados": 44,
-        "aprovados_fonte": 2,
-        "aprovados_texto": 2,
-        "rejeitados": 18,
+        "coletados": 60,
+        "aprovados_fonte": 8,
+        "aprovados_texto": 8,
+        "rejeitados": 12,
         "publicados": 1
       },
-      "melhor_titulo": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
-      "score_fonte": 90,
+      "melhor_titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "score_fonte": 94,
       "score_texto": 94,
       "tem_imagem": true
     },
