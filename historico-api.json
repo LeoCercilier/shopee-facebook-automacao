@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T17:51:04.794Z",
+  "atualizado_em": "2026-12-21T21:44:56.362Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2425,6 +2425,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1575794607901011",
       "publicado_em": "2026-12-20T17:51:04.794Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b",
+      "chave": "https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1576967571117048",
+      "publicado_em": "2026-12-21T21:44:56.362Z"
     }
   ]
 }
