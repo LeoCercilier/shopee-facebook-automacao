@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T17:30:10.542Z",
+  "atualizado_em": "2026-12-21T21:17:35.750Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -3433,6 +3433,39 @@
       "titulo": "Xiaomi Mi Vacuum Cleaner Light: aspirador sem fio promete facilitar a limpeza para quem tem pets",
       "post_id": "1402223216297975_122136397353476480",
       "publicado_em": "2026-12-20T17:30:10.542Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "sebrae-pr",
+      "fonte_nome": "Sebrae/PR",
+      "url": "https://sebraepr.com.br/simples-nacional-ou-lucro-presumido/",
+      "titulo": "Simples Nacional ou Lucro Presumido: entenda as diferenças e escolha com segurança",
+      "post_id": "369805844018354_1576951214452017",
+      "publicado_em": "2026-12-21T21:17:17.995Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1332730186586435",
+      "pagina_nome": "Rota das Duas Rodas - Acessórios",
+      "fonte_id": "motociclismo-online",
+      "fonte_nome": "Motociclismo Online",
+      "url": "https://motociclismoonline.com.br/bajaj/dominar-ns400z/bajaj-ns400z-40-cv-174-quilos-e-preco-de-r-26-990/",
+      "titulo": "Bajaj NS400Z: 40 cv, 174 quilos e preço de R$ 26.990",
+      "post_id": "1332730186586435_122130014343486415",
+      "publicado_em": "2026-12-21T21:17:26.381Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1402223216297975",
+      "pagina_nome": "Casa & Conforto Utilidades",
+      "fonte_id": "precolandia",
+      "fonte_nome": "Blog Preçolandia",
+      "url": "https://blog.precolandia.com.br/refil-de-purificador-como-identificar/",
+      "titulo": "Refil de purificador: como identificar o modelo compatível",
+      "post_id": "1402223216297975_122136656025476480",
+      "publicado_em": "2026-12-21T21:17:35.750Z"
     }
   ]
 }

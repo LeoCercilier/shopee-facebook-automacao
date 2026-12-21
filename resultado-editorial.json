@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-20T17:30:10.543Z",
+  "gerado_em": "2026-12-21T21:17:35.812Z",
   "publicados": 3,
   "sem_conteudo": 1,
   "erros": 0,
@@ -8,12 +8,12 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1575778447902627",
+      "post_id": "369805844018354_1576951214452017",
       "tipo": "feed",
-      "titulo": "Muito evento pra pouco dinheiro — by Pedro Vinicio",
-      "url": "https://braziljournal.com/muito-evento-pra-pouco-dinheiro-by-pedro-vinicio",
-      "fonte": "Brazil Journal",
-      "fonte_id": "brazil-journal"
+      "titulo": "Simples Nacional ou Lucro Presumido: entenda as diferenças e escolha com segurança",
+      "url": "https://sebraepr.com.br/simples-nacional-ou-lucro-presumido/",
+      "fonte": "Sebrae/PR",
+      "fonte_id": "sebrae-pr"
     },
     {
       "page_id": "1247772158429331",
@@ -25,10 +25,10 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122129813565486415",
+      "post_id": "1332730186586435_122130014343486415",
       "tipo": "feed",
-      "titulo": "Programa da Yamaha no Brasil é premiado em avaliação global da marca",
-      "url": "https://motociclismoonline.com.br/noticias/programa-yamaha-mecanica-mulheres-reconhecimento-global/",
+      "titulo": "Bajaj NS400Z: 40 cv, 174 quilos e preço de R$ 26.990",
+      "url": "https://motociclismoonline.com.br/bajaj/dominar-ns400z/bajaj-ns400z-40-cv-174-quilos-e-preco-de-r-26-990/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -36,12 +36,12 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122136397353476480",
-      "tipo": "photo",
-      "titulo": "Xiaomi Mi Vacuum Cleaner Light: aspirador sem fio promete facilitar a limpeza para quem tem pets",
-      "url": "https://casa.abril.com.br/news/xiaomi-mi-vacuum-cleaner-light-aspirador-sem-fio-promete-facilitar-a-limpeza-para-quem-tem-pets/",
-      "fonte": "Casa Abril",
-      "fonte_id": "casa-abril"
+      "post_id": "1402223216297975_122136656025476480",
+      "tipo": "feed",
+      "titulo": "Refil de purificador: como identificar o modelo compatível",
+      "url": "https://blog.precolandia.com.br/refil-de-purificador-como-identificar/",
+      "fonte": "Blog Preçolandia",
+      "fonte_id": "precolandia"
     }
   ]
 }
