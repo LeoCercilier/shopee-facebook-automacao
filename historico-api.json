@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-21T21:44:56.362Z",
+  "atualizado_em": "2026-12-22T19:57:29.806Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2437,6 +2437,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1576967571117048",
       "publicado_em": "2026-12-21T21:44:56.362Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/alifar/openai-says-gpt-6-cyber-adapted-an-nginx-exploit-during-heavy-load-tests-oh6",
+      "chave": "https://dev.to/alifar/openai-says-gpt-6-cyber-adapted-an-nginx-exploit-during-heavy-load-tests-oh6",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1577924007688071",
+      "publicado_em": "2026-12-22T19:57:29.806Z"
     }
   ]
 }
