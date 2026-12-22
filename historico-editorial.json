@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-21T21:17:35.750Z",
+  "atualizado_em": "2026-12-22T19:38:54.693Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -3466,6 +3466,39 @@
       "titulo": "Refil de purificador: como identificar o modelo compatível",
       "post_id": "1402223216297975_122136656025476480",
       "publicado_em": "2026-12-21T21:17:35.750Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "brazil-journal",
+      "fonte_nome": "Brazil Journal",
+      "url": "https://braziljournal.com/galapagos-ve-bom-ponto-de-entrada-na-renda-fixa-americana",
+      "titulo": "Galapagos vê bom ponto de entrada na renda fixa americana",
+      "post_id": "369805844018354_1577908151022990",
+      "publicado_em": "2026-12-22T19:38:32.555Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1332730186586435",
+      "pagina_nome": "Rota das Duas Rodas - Acessórios",
+      "fonte_id": "motociclismo-online",
+      "fonte_nome": "Motociclismo Online",
+      "url": "https://motociclismoonline.com.br/especiais/nakata-motopecas-expansao-mercado-reposicao/",
+      "titulo": "Nakata amplia linha de motopeças e mira expansão internacional",
+      "post_id": "1332730186586435_122130190407486415",
+      "publicado_em": "2026-12-22T19:38:42.541Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1402223216297975",
+      "pagina_nome": "Casa & Conforto Utilidades",
+      "fonte_id": "casa-abril",
+      "fonte_nome": "Casa Abril",
+      "url": "https://casa.abril.com.br/faca-voce-mesmo/feng-shui-no-natal-como-harmonizar-a-decoracao-e-atrair-boas-energias/",
+      "titulo": "Feng Shui no Natal: como harmonizar a decoração e atrair boas energias",
+      "post_id": "1402223216297975_122136902973476480",
+      "publicado_em": "2026-12-22T19:38:54.693Z"
     }
   ]
 }
