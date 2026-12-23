@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T19:57:29.806Z",
+  "atualizado_em": "2026-12-23T19:38:43.708Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2449,6 +2449,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1577924007688071",
       "publicado_em": "2026-12-22T19:57:29.806Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/katul1512/your-ai-agent-worked-yesterday-what-changed-today-2l52",
+      "chave": "https://dev.to/katul1512/your-ai-agent-worked-yesterday-what-changed-today-2l52",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1579000727580399",
+      "publicado_em": "2026-12-23T19:38:43.708Z"
     }
   ]
 }
