@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-22T19:38:54.695Z",
+  "gerado_em": "2026-12-23T19:18:04.235Z",
   "publicados": 3,
   "sem_conteudo": 1,
   "erros": 0,
@@ -8,12 +8,12 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1577908151022990",
-      "tipo": "photo",
-      "titulo": "Galapagos vê bom ponto de entrada na renda fixa americana",
-      "url": "https://braziljournal.com/galapagos-ve-bom-ponto-de-entrada-na-renda-fixa-americana",
-      "fonte": "Brazil Journal",
-      "fonte_id": "brazil-journal"
+      "post_id": "369805844018354_1578985517581920",
+      "tipo": "feed",
+      "titulo": "Quem não pode ser MEI? Veja quais atividades e situações impedem o enquadramento",
+      "url": "https://sebraepr.com.br/quem-nao-pode-ser-mei/",
+      "fonte": "Sebrae/PR",
+      "fonte_id": "sebrae-pr"
     },
     {
       "page_id": "1247772158429331",
@@ -25,10 +25,10 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122130190407486415",
+      "post_id": "1332730186586435_122130393747486415",
       "tipo": "feed",
-      "titulo": "Nakata amplia linha de motopeças e mira expansão internacional",
-      "url": "https://motociclismoonline.com.br/especiais/nakata-motopecas-expansao-mercado-reposicao/",
+      "titulo": "Nakata amplia linha de motopeças e prepara 425 itens para 2027",
+      "url": "https://motociclismoonline.com.br/noticias/nakata-amplia-linha-de-motopecas-e-prepara-425-itens-para-2027/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -36,12 +36,12 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122136902973476480",
-      "tipo": "photo",
-      "titulo": "Feng Shui no Natal: como harmonizar a decoração e atrair boas energias",
-      "url": "https://casa.abril.com.br/faca-voce-mesmo/feng-shui-no-natal-como-harmonizar-a-decoracao-e-atrair-boas-energias/",
-      "fonte": "Casa Abril",
-      "fonte_id": "casa-abril"
+      "post_id": "1402223216297975_122137124433476480",
+      "tipo": "feed",
+      "titulo": "Como montar um estojo de ferramentas leves",
+      "url": "https://blog.precolandia.com.br/como-montar-um-estojo-de-ferramentas-leves/",
+      "fonte": "Blog Preçolandia",
+      "fonte_id": "precolandia"
     }
   ]
 }

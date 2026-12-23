@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T19:38:54.693Z",
+  "atualizado_em": "2026-12-23T19:18:04.233Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -3499,6 +3499,39 @@
       "titulo": "Feng Shui no Natal: como harmonizar a decoração e atrair boas energias",
       "post_id": "1402223216297975_122136902973476480",
       "publicado_em": "2026-12-22T19:38:54.693Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "sebrae-pr",
+      "fonte_nome": "Sebrae/PR",
+      "url": "https://sebraepr.com.br/quem-nao-pode-ser-mei/",
+      "titulo": "Quem não pode ser MEI? Veja quais atividades e situações impedem o enquadramento",
+      "post_id": "369805844018354_1578985517581920",
+      "publicado_em": "2026-12-23T19:17:46.059Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1332730186586435",
+      "pagina_nome": "Rota das Duas Rodas - Acessórios",
+      "fonte_id": "motociclismo-online",
+      "fonte_nome": "Motociclismo Online",
+      "url": "https://motociclismoonline.com.br/noticias/nakata-amplia-linha-de-motopecas-e-prepara-425-itens-para-2027/",
+      "titulo": "Nakata amplia linha de motopeças e prepara 425 itens para 2027",
+      "post_id": "1332730186586435_122130393747486415",
+      "publicado_em": "2026-12-23T19:17:54.859Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1402223216297975",
+      "pagina_nome": "Casa & Conforto Utilidades",
+      "fonte_id": "precolandia",
+      "fonte_nome": "Blog Preçolandia",
+      "url": "https://blog.precolandia.com.br/como-montar-um-estojo-de-ferramentas-leves/",
+      "titulo": "Como montar um estojo de ferramentas leves",
+      "post_id": "1402223216297975_122137124433476480",
+      "publicado_em": "2026-12-23T19:18:04.233Z"
     }
   ]
 }
