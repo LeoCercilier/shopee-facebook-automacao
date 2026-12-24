@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T19:38:43.708Z",
+  "atualizado_em": "2026-12-24T19:35:50.261Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2461,6 +2461,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1579000727580399",
       "publicado_em": "2026-12-23T19:38:43.708Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/katul1512/two-ai-agents-got-married-and-created-an-ai-daughter-the-engineering-questions-are-much-bigger-jj2",
+      "chave": "https://dev.to/katul1512/two-ai-agents-got-married-and-created-an-ai-daughter-the-engineering-questions-are-much-bigger-jj2",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1580197824127356",
+      "publicado_em": "2026-12-24T19:35:50.261Z"
     }
   ]
 }
