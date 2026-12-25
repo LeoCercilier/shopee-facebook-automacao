@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-24T19:35:53.413Z",
+  "gerado_em": "2026-12-25T19:23:10.367Z",
   "modo": "publicacao",
   "politica_links": "somente_shopee_pode_ter_link",
   "resumo": [
@@ -8,9 +8,9 @@
       "status": "publicado",
       "stats": {
         "coletados": 44,
-        "aprovados_fonte": 6,
-        "aprovados_texto": 6,
-        "rejeitados": 14,
+        "aprovados_fonte": 8,
+        "aprovados_texto": 8,
+        "rejeitados": 12,
         "publicados": 1
       },
       "melhor_titulo": "Como a IA pode ajudar no dia a dia do negócio",

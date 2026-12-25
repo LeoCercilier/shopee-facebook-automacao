@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T19:35:50.261Z",
+  "atualizado_em": "2026-12-25T19:23:07.081Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2473,6 +2473,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1580197824127356",
       "publicado_em": "2026-12-24T19:35:50.261Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
+      "chave": "https://dev.to/thethirdcup/three-years-of-trust-in-an-imperfect-human-ai-working-relationship-4o0m",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1581433414003797",
+      "publicado_em": "2026-12-25T19:23:07.081Z"
     }
   ]
 }
