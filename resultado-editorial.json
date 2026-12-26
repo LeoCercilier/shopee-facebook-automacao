@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-25T19:00:46.232Z",
+  "gerado_em": "2026-12-26T17:50:53.932Z",
   "publicados": 3,
   "sem_conteudo": 1,
   "erros": 0,
@@ -8,12 +8,12 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1581391297341342",
-      "tipo": "feed",
-      "titulo": "Como calcular a margem de lucro da sua empresa de forma simples",
-      "url": "https://sebraepr.com.br/como-calcular-margem-de-lucro/",
-      "fonte": "Sebrae/PR",
-      "fonte_id": "sebrae-pr"
+      "post_id": "369805844018354_1582489287231543",
+      "tipo": "photo",
+      "titulo": "Inpasa vai investir R$ 800 milhões em expansão de usina da Bahia",
+      "url": "https://braziljournal.com/exclusivo-inpasa-vai-investir-r-800-milhoes-em-expansao-de-usina-da-bahia",
+      "fonte": "Brazil Journal",
+      "fonte_id": "brazil-journal"
     },
     {
       "page_id": "1247772158429331",
@@ -25,10 +25,10 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122130768771486415",
+      "post_id": "1332730186586435_122130982629486415",
       "tipo": "feed",
-      "titulo": "Moto Morini Seiemmezzo 650 SCR: comportamento moderno com tempero italiano",
-      "url": "https://motociclismoonline.com.br/testes/moto-morini-seiemmezzo-650-scr-comportamento-moderno-com-tempero-italiano/",
+      "titulo": "Revisão preventiva de motos: cinco pontos merecem atenção para evitar gastos maiores",
+      "url": "https://motociclismoonline.com.br/noticias/revisao-preventiva-de-motos-cinco-pontos-merecem-atencao-para-evitar-gastos-maiores/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -36,12 +36,12 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122137511871476480",
-      "tipo": "feed",
-      "titulo": "Organizador vertical para correspondência",
-      "url": "https://blog.precolandia.com.br/organizador-vertical-para-correspondencia/",
-      "fonte": "Blog Preçolandia",
-      "fonte_id": "precolandia"
+      "post_id": "1402223216297975_122137711989476480",
+      "tipo": "photo",
+      "titulo": "Dicas de especialista: como tirar mofo e evitar umidade na parede no verão",
+      "url": "https://casa.abril.com.br/minha-casa/como-tirar-mofo-e-evitar-umidade-na-parede-no-verao-dicas-de-especialista/",
+      "fonte": "Casa Abril",
+      "fonte_id": "casa-abril"
     }
   ]
 }

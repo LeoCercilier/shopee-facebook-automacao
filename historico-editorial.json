@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T19:00:46.230Z",
+  "atualizado_em": "2026-12-26T17:50:53.931Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -3598,6 +3598,39 @@
       "titulo": "Organizador vertical para correspondência",
       "post_id": "1402223216297975_122137511871476480",
       "publicado_em": "2026-12-25T19:00:46.230Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "brazil-journal",
+      "fonte_nome": "Brazil Journal",
+      "url": "https://braziljournal.com/exclusivo-inpasa-vai-investir-r-800-milhoes-em-expansao-de-usina-da-bahia",
+      "titulo": "Inpasa vai investir R$ 800 milhões em expansão de usina da Bahia",
+      "post_id": "369805844018354_1582489287231543",
+      "publicado_em": "2026-12-26T17:50:32.651Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1332730186586435",
+      "pagina_nome": "Rota das Duas Rodas - Acessórios",
+      "fonte_id": "motociclismo-online",
+      "fonte_nome": "Motociclismo Online",
+      "url": "https://motociclismoonline.com.br/noticias/revisao-preventiva-de-motos-cinco-pontos-merecem-atencao-para-evitar-gastos-maiores/",
+      "titulo": "Revisão preventiva de motos: cinco pontos merecem atenção para evitar gastos maiores",
+      "post_id": "1332730186586435_122130982629486415",
+      "publicado_em": "2026-12-26T17:50:45.615Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1402223216297975",
+      "pagina_nome": "Casa & Conforto Utilidades",
+      "fonte_id": "casa-abril",
+      "fonte_nome": "Casa Abril",
+      "url": "https://casa.abril.com.br/minha-casa/como-tirar-mofo-e-evitar-umidade-na-parede-no-verao-dicas-de-especialista/",
+      "titulo": "Dicas de especialista: como tirar mofo e evitar umidade na parede no verão",
+      "post_id": "1402223216297975_122137711989476480",
+      "publicado_em": "2026-12-26T17:50:53.931Z"
     }
   ]
 }
