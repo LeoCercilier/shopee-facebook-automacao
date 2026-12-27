@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-26T18:13:57.990Z",
+  "atualizado_em": "2026-12-27T18:31:18.449Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2497,6 +2497,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1582507380563067",
       "publicado_em": "2026-12-26T18:13:57.990Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/vladimir_beskorovainyi/llm-benchmarks-i-gave-one-model-the-same-100-questions-four-ways-and-got-10-29-58-and-93-30h3",
+      "chave": "https://dev.to/vladimir_beskorovainyi/llm-benchmarks-i-gave-one-model-the-same-100-questions-four-ways-and-got-10-29-58-and-93-30h3",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1583621470451658",
+      "publicado_em": "2026-12-27T18:31:18.449Z"
     }
   ]
 }
