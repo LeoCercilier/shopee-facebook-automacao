@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-26T17:50:53.931Z",
+  "atualizado_em": "2026-12-27T18:14:34.628Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -3631,6 +3631,39 @@
       "titulo": "Dicas de especialista: como tirar mofo e evitar umidade na parede no verão",
       "post_id": "1402223216297975_122137711989476480",
       "publicado_em": "2026-12-26T17:50:53.931Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "sebrae-pr",
+      "fonte_nome": "Sebrae/PR",
+      "url": "https://sebraepr.com.br/como-migrar-de-mei-para-me/",
+      "titulo": "Como migrar de MEI para ME: veja quando fazer a mudança e o passo a passo",
+      "post_id": "369805844018354_1583608940452911",
+      "publicado_em": "2026-12-27T18:14:12.805Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1332730186586435",
+      "pagina_nome": "Rota das Duas Rodas - Acessórios",
+      "fonte_id": "motociclismo-online",
+      "fonte_nome": "Motociclismo Online",
+      "url": "https://motociclismoonline.com.br/especiais/carros-eletricos-emplacam-mais-que-motos-eletricas-o-que-falta-para-a-eletrificacao-das-motos-crescer/",
+      "titulo": "Carros elétricos avançam, mas motos ainda patinam: o que falta para a eletrificação?",
+      "post_id": "1332730186586435_122131241769486415",
+      "publicado_em": "2026-12-27T18:14:24.830Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1402223216297975",
+      "pagina_nome": "Casa & Conforto Utilidades",
+      "fonte_id": "precolandia",
+      "fonte_nome": "Blog Preçolandia",
+      "url": "https://blog.precolandia.com.br/como-corrigir-anotacoes/",
+      "titulo": "Como corrigir anotações sem perder a informação original",
+      "post_id": "1402223216297975_122137910511476480",
+      "publicado_em": "2026-12-27T18:14:34.628Z"
     }
   ]
 }
