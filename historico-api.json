@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T18:31:18.449Z",
+  "atualizado_em": "2026-12-28T23:26:18.034Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2509,6 +2509,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1583621470451658",
       "publicado_em": "2026-12-27T18:31:18.449Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
+      "chave": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1584872076993264",
+      "publicado_em": "2026-12-28T23:26:18.034Z"
     }
   ]
 }
