@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-27T18:14:34.630Z",
+  "gerado_em": "2026-12-28T22:59:12.157Z",
   "publicados": 3,
   "sem_conteudo": 1,
   "erros": 0,
@@ -8,12 +8,12 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1583608940452911",
-      "tipo": "feed",
-      "titulo": "Como migrar de MEI para ME: veja quando fazer a mudança e o passo a passo",
-      "url": "https://sebraepr.com.br/como-migrar-de-mei-para-me/",
-      "fonte": "Sebrae/PR",
-      "fonte_id": "sebrae-pr"
+      "post_id": "369805844018354_1584856836994788",
+      "tipo": "photo",
+      "titulo": "O ‘tesouraço’ da Colômbia para fazer o Estado caber no Orçamento",
+      "url": "https://braziljournal.com/o-tesouraco-da-colombia-para-fazer-o-estado-caber-no-orcamento",
+      "fonte": "Brazil Journal",
+      "fonte_id": "brazil-journal"
     },
     {
       "page_id": "1247772158429331",
@@ -25,10 +25,10 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122131241769486415",
+      "post_id": "1332730186586435_122131454169486415",
       "tipo": "feed",
-      "titulo": "Carros elétricos avançam, mas motos ainda patinam: o que falta para a eletrificação?",
-      "url": "https://motociclismoonline.com.br/especiais/carros-eletricos-emplacam-mais-que-motos-eletricas-o-que-falta-para-a-eletrificacao-das-motos-crescer/",
+      "titulo": "Moto elétrica da TVS atinge 288 km/h e quebra recorde de arrancada",
+      "url": "https://motociclismoonline.com.br/noticias/tvs-apache-rte-moto-eletrica-recorde/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -36,10 +36,10 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122137910511476480",
+      "post_id": "1402223216297975_122138147607476480",
       "tipo": "feed",
-      "titulo": "Como corrigir anotações sem perder a informação original",
-      "url": "https://blog.precolandia.com.br/como-corrigir-anotacoes/",
+      "titulo": "Como organizar roupas usadas que ainda podem ser vestidas",
+      "url": "https://blog.precolandia.com.br/como-organizar-roupas-usadas/",
       "fonte": "Blog Preçolandia",
       "fonte_id": "precolandia"
     }
