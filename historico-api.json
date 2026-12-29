@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T23:26:18.034Z",
+  "atualizado_em": "2026-12-29T20:52:31.553Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2521,6 +2521,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1584872076993264",
       "publicado_em": "2026-12-28T23:26:18.034Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/aws-builders/my-ai-agent-was-confidently-wrong-four-times-in-one-day-ej2",
+      "chave": "https://dev.to/aws-builders/my-ai-agent-was-confidently-wrong-four-times-in-one-day-ej2",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1585802403566898",
+      "publicado_em": "2026-12-29T20:52:31.553Z"
     }
   ]
 }
