@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-28T22:59:12.157Z",
+  "gerado_em": "2026-12-29T20:28:48.399Z",
   "publicados": 3,
   "sem_conteudo": 1,
   "erros": 0,
@@ -8,12 +8,12 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1584856836994788",
-      "tipo": "photo",
-      "titulo": "O ‘tesouraço’ da Colômbia para fazer o Estado caber no Orçamento",
-      "url": "https://braziljournal.com/o-tesouraco-da-colombia-para-fazer-o-estado-caber-no-orcamento",
-      "fonte": "Brazil Journal",
-      "fonte_id": "brazil-journal"
+      "post_id": "369805844018354_1585787630235042",
+      "tipo": "feed",
+      "titulo": "Como expandir meu negócio? 5 estratégias para crescer de forma sustentável",
+      "url": "https://sebraepr.com.br/passo-a-passo-para-expandir-o-seu-negocio/",
+      "fonte": "Sebrae/PR",
+      "fonte_id": "sebrae-pr"
     },
     {
       "page_id": "1247772158429331",
@@ -25,10 +25,10 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122131454169486415",
+      "post_id": "1332730186586435_122131622259486415",
       "tipo": "feed",
-      "titulo": "Moto elétrica da TVS atinge 288 km/h e quebra recorde de arrancada",
-      "url": "https://motociclismoonline.com.br/noticias/tvs-apache-rte-moto-eletrica-recorde/",
+      "titulo": "Conheça quatro motos que a Benda prepara para sua estreia no Brasil",
+      "url": "https://motociclismoonline.com.br/noticias/conheca-quatro-motos-que-a-benda-prepara-para-sua-estreia-no-brasil/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -36,10 +36,10 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122138147607476480",
+      "post_id": "1402223216297975_122138316927476480",
       "tipo": "feed",
-      "titulo": "Como organizar roupas usadas que ainda podem ser vestidas",
-      "url": "https://blog.precolandia.com.br/como-organizar-roupas-usadas/",
+      "titulo": "Como dividir as tarefas da roupa em casa",
+      "url": "https://blog.precolandia.com.br/como-dividir-as-tarefas-da-roupa-em-casa/",
       "fonte": "Blog Preçolandia",
       "fonte_id": "precolandia"
     }
