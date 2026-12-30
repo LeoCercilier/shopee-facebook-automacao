@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T20:28:48.398Z",
+  "atualizado_em": "2026-12-30T19:54:32.030Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -3730,6 +3730,39 @@
       "titulo": "Como dividir as tarefas da roupa em casa",
       "post_id": "1402223216297975_122138316927476480",
       "publicado_em": "2026-12-29T20:28:48.398Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "brazil-journal",
+      "fonte_nome": "Brazil Journal",
+      "url": "https://braziljournal.com/gpa-fecha-acordo-que-reduz-divida-tributaria-de-r-10-bi",
+      "titulo": "GPA fecha acordo que reduz dívida tributária de R$ 10 bi",
+      "post_id": "369805844018354_1586813836799088",
+      "publicado_em": "2026-12-30T19:54:07.251Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1332730186586435",
+      "pagina_nome": "Rota das Duas Rodas - Acessórios",
+      "fonte_id": "motociclismo-online",
+      "fonte_nome": "Motociclismo Online",
+      "url": "https://motociclismoonline.com.br/noticias/j-toledo-resultado-2025-melhor-desempenho-15-anos-suzuki-haojue-zontes/",
+      "titulo": "J.Toledo supera resultados de 2025 e espera melhor desempenho em 15 anos",
+      "post_id": "1332730186586435_122131797663486415",
+      "publicado_em": "2026-12-30T19:54:20.202Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1402223216297975",
+      "pagina_nome": "Casa & Conforto Utilidades",
+      "fonte_id": "precolandia",
+      "fonte_nome": "Blog Preçolandia",
+      "url": "https://blog.precolandia.com.br/servir-prato-com-molho-borda/",
+      "titulo": "Como servir um prato com molho sem ocupar toda a borda",
+      "post_id": "1402223216297975_122138541759476480",
+      "publicado_em": "2026-12-30T19:54:32.030Z"
     }
   ]
 }

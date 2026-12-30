@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-29T20:28:48.399Z",
+  "gerado_em": "2026-12-30T19:54:32.032Z",
   "publicados": 3,
   "sem_conteudo": 1,
   "erros": 0,
@@ -8,12 +8,12 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1585787630235042",
-      "tipo": "feed",
-      "titulo": "Como expandir meu negócio? 5 estratégias para crescer de forma sustentável",
-      "url": "https://sebraepr.com.br/passo-a-passo-para-expandir-o-seu-negocio/",
-      "fonte": "Sebrae/PR",
-      "fonte_id": "sebrae-pr"
+      "post_id": "369805844018354_1586813836799088",
+      "tipo": "photo",
+      "titulo": "GPA fecha acordo que reduz dívida tributária de R$ 10 bi",
+      "url": "https://braziljournal.com/gpa-fecha-acordo-que-reduz-divida-tributaria-de-r-10-bi",
+      "fonte": "Brazil Journal",
+      "fonte_id": "brazil-journal"
     },
     {
       "page_id": "1247772158429331",
@@ -25,10 +25,10 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122131622259486415",
+      "post_id": "1332730186586435_122131797663486415",
       "tipo": "feed",
-      "titulo": "Conheça quatro motos que a Benda prepara para sua estreia no Brasil",
-      "url": "https://motociclismoonline.com.br/noticias/conheca-quatro-motos-que-a-benda-prepara-para-sua-estreia-no-brasil/",
+      "titulo": "J.Toledo supera resultados de 2025 e espera melhor desempenho em 15 anos",
+      "url": "https://motociclismoonline.com.br/noticias/j-toledo-resultado-2025-melhor-desempenho-15-anos-suzuki-haojue-zontes/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -36,10 +36,10 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122138316927476480",
+      "post_id": "1402223216297975_122138541759476480",
       "tipo": "feed",
-      "titulo": "Como dividir as tarefas da roupa em casa",
-      "url": "https://blog.precolandia.com.br/como-dividir-as-tarefas-da-roupa-em-casa/",
+      "titulo": "Como servir um prato com molho sem ocupar toda a borda",
+      "url": "https://blog.precolandia.com.br/servir-prato-com-molho-borda/",
       "fonte": "Blog Preçolandia",
       "fonte_id": "precolandia"
     }
