@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-30T19:54:32.032Z",
+  "gerado_em": "2026-12-31T20:13:51.450Z",
   "publicados": 3,
   "sem_conteudo": 1,
   "erros": 0,
@@ -8,12 +8,12 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1586813836799088",
-      "tipo": "photo",
-      "titulo": "GPA fecha acordo que reduz dívida tributária de R$ 10 bi",
-      "url": "https://braziljournal.com/gpa-fecha-acordo-que-reduz-divida-tributaria-de-r-10-bi",
-      "fonte": "Brazil Journal",
-      "fonte_id": "brazil-journal"
+      "post_id": "369805844018354_1587989503348188",
+      "tipo": "feed",
+      "titulo": "O que é inscrição estadual? Entenda para que serve e quem precisa desse registro",
+      "url": "https://sebraepr.com.br/o-que-e-inscricao-estadual/",
+      "fonte": "Sebrae/PR",
+      "fonte_id": "sebrae-pr"
     },
     {
       "page_id": "1247772158429331",
@@ -25,10 +25,10 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122131797663486415",
+      "post_id": "1332730186586435_122132025843486415",
       "tipo": "feed",
-      "titulo": "J.Toledo supera resultados de 2025 e espera melhor desempenho em 15 anos",
-      "url": "https://motociclismoonline.com.br/noticias/j-toledo-resultado-2025-melhor-desempenho-15-anos-suzuki-haojue-zontes/",
+      "titulo": "Royal Enfield Himalayan 450 supera 8 mil emplacamentos",
+      "url": "https://motociclismoonline.com.br/noticias/royal-enfield-himalayan-450-supera-8-mil-emplacamentos/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -36,10 +36,10 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122138541759476480",
+      "post_id": "1402223216297975_122138752227476480",
       "tipo": "feed",
-      "titulo": "Como servir um prato com molho sem ocupar toda a borda",
-      "url": "https://blog.precolandia.com.br/servir-prato-com-molho-borda/",
+      "titulo": "Como cortar bolo retangular em porções do mesmo tamanho",
+      "url": "https://blog.precolandia.com.br/como-cortar-bolo-retangular-em-porcoes/",
       "fonte": "Blog Preçolandia",
       "fonte_id": "precolandia"
     }

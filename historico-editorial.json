@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T19:54:32.030Z",
+  "atualizado_em": "2026-12-31T20:13:51.449Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -3763,6 +3763,39 @@
       "titulo": "Como servir um prato com molho sem ocupar toda a borda",
       "post_id": "1402223216297975_122138541759476480",
       "publicado_em": "2026-12-30T19:54:32.030Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "sebrae-pr",
+      "fonte_nome": "Sebrae/PR",
+      "url": "https://sebraepr.com.br/o-que-e-inscricao-estadual/",
+      "titulo": "O que é inscrição estadual? Entenda para que serve e quem precisa desse registro",
+      "post_id": "369805844018354_1587989503348188",
+      "publicado_em": "2026-12-31T20:13:30.210Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1332730186586435",
+      "pagina_nome": "Rota das Duas Rodas - Acessórios",
+      "fonte_id": "motociclismo-online",
+      "fonte_nome": "Motociclismo Online",
+      "url": "https://motociclismoonline.com.br/noticias/royal-enfield-himalayan-450-supera-8-mil-emplacamentos/",
+      "titulo": "Royal Enfield Himalayan 450 supera 8 mil emplacamentos",
+      "post_id": "1332730186586435_122132025843486415",
+      "publicado_em": "2026-12-31T20:13:39.221Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1402223216297975",
+      "pagina_nome": "Casa & Conforto Utilidades",
+      "fonte_id": "precolandia",
+      "fonte_nome": "Blog Preçolandia",
+      "url": "https://blog.precolandia.com.br/como-cortar-bolo-retangular-em-porcoes/",
+      "titulo": "Como cortar bolo retangular em porções do mesmo tamanho",
+      "post_id": "1402223216297975_122138752227476480",
+      "publicado_em": "2026-12-31T20:13:51.448Z"
     }
   ]
 }
