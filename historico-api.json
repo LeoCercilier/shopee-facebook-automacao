@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T20:19:38.239Z",
+  "atualizado_em": "2026-12-31T20:36:56.078Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2545,6 +2545,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1586832070130598",
       "publicado_em": "2026-12-30T20:19:38.239Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
+      "chave": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1588007423346396",
+      "publicado_em": "2026-12-31T20:36:56.078Z"
     }
   ]
 }
