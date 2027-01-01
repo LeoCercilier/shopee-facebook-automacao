@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-31T20:13:51.450Z",
+  "gerado_em": "2027-01-01T20:29:53.698Z",
   "publicados": 3,
   "sem_conteudo": 1,
   "erros": 0,
@@ -8,12 +8,12 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1587989503348188",
+      "post_id": "369805844018354_1589245689889236",
       "tipo": "feed",
-      "titulo": "O que é inscrição estadual? Entenda para que serve e quem precisa desse registro",
-      "url": "https://sebraepr.com.br/o-que-e-inscricao-estadual/",
-      "fonte": "Sebrae/PR",
-      "fonte_id": "sebrae-pr"
+      "titulo": "O inventário de gente",
+      "url": "https://braziljournal.com/o-inventario-de-gente",
+      "fonte": "Brazil Journal",
+      "fonte_id": "brazil-journal"
     },
     {
       "page_id": "1247772158429331",
@@ -25,10 +25,10 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122132025843486415",
+      "post_id": "1332730186586435_122132235843486415",
       "tipo": "feed",
-      "titulo": "Royal Enfield Himalayan 450 supera 8 mil emplacamentos",
-      "url": "https://motociclismoonline.com.br/noticias/royal-enfield-himalayan-450-supera-8-mil-emplacamentos/",
+      "titulo": "Listamos 27 motos que podem chegar ao Brasil em 2027: veja os modelos",
+      "url": "https://motociclismoonline.com.br/especiais/listamos-27-motos-que-podem-chegar-ao-brasil-em-2027-veja-os-modelos/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -36,10 +36,10 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122138752227476480",
+      "post_id": "1402223216297975_122138961345476480",
       "tipo": "feed",
-      "titulo": "Como cortar bolo retangular em porções do mesmo tamanho",
-      "url": "https://blog.precolandia.com.br/como-cortar-bolo-retangular-em-porcoes/",
+      "titulo": "Como identificar as peças de um faqueiro já comprado",
+      "url": "https://blog.precolandia.com.br/identificar-pecas-faqueiro-existente/",
       "fonte": "Blog Preçolandia",
       "fonte_id": "precolandia"
     }
