@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T20:36:56.078Z",
+  "atualizado_em": "2027-01-01T20:55:58.160Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -2557,6 +2557,18 @@
       "titulo": "Como a IA pode ajudar no dia a dia do negócio",
       "post_id": "369805844018354_1588007423346396",
       "publicado_em": "2026-12-31T20:36:56.078Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "devto",
+      "fonte_nome": "DEV.to",
+      "url": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+      "chave": "https://dev.to/thethirdcup/ink-diff-your-ai-moved-the-code-your-map-didnt-243f",
+      "titulo": "Como a IA pode ajudar no dia a dia do negócio",
+      "post_id": "369805844018354_1589260293221109",
+      "publicado_em": "2027-01-01T20:55:58.160Z"
     }
   ]
 }
