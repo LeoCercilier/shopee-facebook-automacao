@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2027-01-01T20:29:53.698Z",
+  "gerado_em": "2027-01-02T18:43:50.074Z",
   "publicados": 3,
   "sem_conteudo": 1,
   "erros": 0,
@@ -8,12 +8,12 @@
       "page_id": "369805844018354",
       "pagina_nome": "Marketing Tips",
       "status": "publicado",
-      "post_id": "369805844018354_1589245689889236",
+      "post_id": "369805844018354_1590182306462241",
       "tipo": "feed",
-      "titulo": "O inventário de gente",
-      "url": "https://braziljournal.com/o-inventario-de-gente",
-      "fonte": "Brazil Journal",
-      "fonte_id": "brazil-journal"
+      "titulo": "Quanto custa abrir uma empresa? Entenda os custos para ter um CNPJ",
+      "url": "https://sebraepr.com.br/5-passos-para-abrir-um-negocio/",
+      "fonte": "Sebrae/PR",
+      "fonte_id": "sebrae-pr"
     },
     {
       "page_id": "1247772158429331",
@@ -25,10 +25,10 @@
       "page_id": "1332730186586435",
       "pagina_nome": "Rota das Duas Rodas - Acessórios",
       "status": "publicado",
-      "post_id": "1332730186586435_122132235843486415",
+      "post_id": "1332730186586435_122132403945486415",
       "tipo": "feed",
-      "titulo": "Listamos 27 motos que podem chegar ao Brasil em 2027: veja os modelos",
-      "url": "https://motociclismoonline.com.br/especiais/listamos-27-motos-que-podem-chegar-ao-brasil-em-2027-veja-os-modelos/",
+      "titulo": "Novas marcas de motos no Brasil: como a concorrência pode mudar o mercado em 2027?",
+      "url": "https://motociclismoonline.com.br/especiais/novas-marcas-de-motos-no-brasil-como-a-concorrencia-pode-mudar-o-mercado-em-2027/",
       "fonte": "Motociclismo Online",
       "fonte_id": "motociclismo-online"
     },
@@ -36,10 +36,10 @@
       "page_id": "1402223216297975",
       "pagina_nome": "Casa & Conforto Utilidades",
       "status": "publicado",
-      "post_id": "1402223216297975_122138961345476480",
+      "post_id": "1402223216297975_122139167049476480",
       "tipo": "feed",
-      "titulo": "Como identificar as peças de um faqueiro já comprado",
-      "url": "https://blog.precolandia.com.br/identificar-pecas-faqueiro-existente/",
+      "titulo": "Como montar lugares extras com dois jogos de pratos",
+      "url": "https://blog.precolandia.com.br/lugares-extras-dois-jogos-de-pratos/",
       "fonte": "Blog Preçolandia",
       "fonte_id": "precolandia"
     }

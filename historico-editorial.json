@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-01T20:29:53.697Z",
+  "atualizado_em": "2027-01-02T18:43:50.072Z",
   "publicacoes": [
     {
       "status": "publicado",
@@ -3829,6 +3829,39 @@
       "titulo": "Como identificar as peças de um faqueiro já comprado",
       "post_id": "1402223216297975_122138961345476480",
       "publicado_em": "2027-01-01T20:29:53.697Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "369805844018354",
+      "pagina_nome": "Marketing Tips",
+      "fonte_id": "sebrae-pr",
+      "fonte_nome": "Sebrae/PR",
+      "url": "https://sebraepr.com.br/5-passos-para-abrir-um-negocio/",
+      "titulo": "Quanto custa abrir uma empresa? Entenda os custos para ter um CNPJ",
+      "post_id": "369805844018354_1590182306462241",
+      "publicado_em": "2027-01-02T18:43:30.404Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1332730186586435",
+      "pagina_nome": "Rota das Duas Rodas - Acessórios",
+      "fonte_id": "motociclismo-online",
+      "fonte_nome": "Motociclismo Online",
+      "url": "https://motociclismoonline.com.br/especiais/novas-marcas-de-motos-no-brasil-como-a-concorrencia-pode-mudar-o-mercado-em-2027/",
+      "titulo": "Novas marcas de motos no Brasil: como a concorrência pode mudar o mercado em 2027?",
+      "post_id": "1332730186586435_122132403945486415",
+      "publicado_em": "2027-01-02T18:43:41.537Z"
+    },
+    {
+      "status": "publicado",
+      "page_id": "1402223216297975",
+      "pagina_nome": "Casa & Conforto Utilidades",
+      "fonte_id": "precolandia",
+      "fonte_nome": "Blog Preçolandia",
+      "url": "https://blog.precolandia.com.br/lugares-extras-dois-jogos-de-pratos/",
+      "titulo": "Como montar lugares extras com dois jogos de pratos",
+      "post_id": "1402223216297975_122139167049476480",
+      "publicado_em": "2027-01-02T18:43:50.072Z"
     }
   ]
 }
